@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DdlMappings">
+    <mapping uuid="dbc58ad9-adff-421f-8b0b-df69ef2379ef" name="employee Mapping">
+      <data-sources db="77a71ca8-aaa7-453b-bf9c-dcd489788d9f" />
+      <scope>
+        <node kind="database" negative="1" />
+      </scope>
+    </mapping>
+  </component>
+</project>
